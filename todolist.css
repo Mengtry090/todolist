@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(45deg, lightgreen,lightblue);
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.container{
+    display: flex;
+    padding: 30px;
+    border: 1px solid gray;
+    gap: 30px;
+    box-shadow: 3px 2px 10px rgba(0,0,0,.3);
+    border-radius: 10px;
+    height: auto;
+    margin: 10px;
+
+}
+.form{
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    width: 300px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,.3);
+    height: 100px;
+}
+.text{
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline: none;
+}
+.list-container{
+    border: 1px solid gray;
+    
+    box-shadow: 2px 2px 5px rgba(0,0,0,.3);
+    border-radius: 5px;
+    background-color: yellow;
+    width: 300px;
+    height: auto;
+}
+.head{
+    margin-top: 10px;
+    text-align: center;
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: 535;
+    letter-spacing: 0.06em;
+}
+ul{
+    margin-top: 10px;
+    padding: 0;
+
+}
+ul li{
+    list-style: none;
+    padding: 15px;
+    border-radius: 1px;
+    width: 100%;
+    font-family: cursive;
+    position: relative;
+    border: 1px solid gray;
+   
+}
+.check{
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.fa-trash{
+    position: absolute;
+    right: 10px;
+    color: red;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.checked{
+    color: gray;
+    text-decoration: line-through;
+}
+p{
+    font-size: 0.7em;
+    text-align: center;
+    color: gray;
+}
